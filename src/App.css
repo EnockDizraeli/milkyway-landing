@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@import url('~@noonnu/jeju-gothic');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  overflow-x: hidden;
+  font-family: "Jeju Gothic", sans-serif;
+  z-index: 1;
+}
+
+.bg-default{
+  background-color: #0A0A0A;
+}
+.bg-transparent{
+  background-color: transparent!important;
+}
+.clip-polygon {
+  clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+}
+a{
+  color: white!important;
+}
+.hero {
+  width: 100vw; /* full viewport width */
+  background-image: url("/src/assets/hero-img.png");
+  background-size: cover;    /* make sure it covers entire area */
+  background-repeat: no-repeat;
+  background-position: center; /* center the image */
+}
+.bg-cta{
+    background-image: url("/src/assets/cta.png");
+  background-size: cover;    /* make sure it covers entire area */
+  background-repeat: no-repeat;
+  background-position: center; /* center the image */
+}
+.heading-1{
+  font-family: "Jeju Gothic", sans-serif;
+  font-size: 70px;
+  letter-spacing: -2px;
+}
+.heading-2{
+  font-family: "Jeju Gothic", sans-serif;
+  font-size: 50px;
+  letter-spacing: -2px;
+}
+.btn{
+  background-color: transparent!important;
+}
+.active-filter{
+  background-color: #4842FA!important;
+}
+.hamburger-icon{
+  width: 50px!important;
+}
+
+.arcade-bg{
+  position:absolute;
+  left: 10vw;
+  z-index: 0;
+  top: 20rem;
+}
+
+.distributor-bg{
+  position:absolute;
+  left: 12vw;
+  z-index: 0;
+}
+
+.glow{
+  position: absolute;
+  right: -20vw;
+}
+
+/* Hide all backgrounds on mobile */
+@media (max-width: 1024px) {
+  .arcade-bg,
+  .distributor-bg {
+    display: none;
+  }
+}
+
+.distributor-glow {
+  position: absolute;
+  bottom: 0rem;      /* push slightly outside for softer glow */
+  right: -62rem;
+  width: 420px;       /* control glow size */
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+}
